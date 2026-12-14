@@ -1,0 +1,152 @@
+Experient 1
+
+mkdir Experiment1
+cd Experiment1
+git init
+echo "1st Experiment" > hello.txt
+git status
+git add hello.txt
+git commit -m "first commit"
+git log
+
+experient 2
+
+mkdir experiment2
+cd experiment2
+git init
+echo "Second Exp" > Hello.txt
+git status
+git add Hello.txt
+git commit -m "Initial commit"
+git log
+git branch
+git branch feature-branch
+git checkout feature-branch
+echo "New feature added" > feature.txt
+git status
+git add feature.txt
+git commit -m "added new"
+
+experient 3
+
+mkdir experiment3
+cd experiment3
+git init
+git branch -M master
+git config --global user.name "Rohini"
+git config --global user.email "your-email"
+echo "Hello" > 1.txt
+cat 1.txt
+git add 1.txt
+git commit -m "Initial project setup"
+git branch feature-branch
+git checkout feature-branch
+echo "Good morning" >> 1.txt
+cat 1.txt
+git status
+git stash
+git status
+git checkout master
+git checkout feature-branch
+git stash list
+git stash apply
+cat 1.txt
+git status
+git branch
+
+experient 4 
+
+git --version
+git config --global user.name "Rohini"
+git config --global user.email "your-email"
+git clone REPOSITORY_URL
+cd repository-folder-name
+ls
+git status
+git remote -v
+
+experient 5
+
+git --version
+git config --global user.name "Rohini"
+git config --global user.email "your-email"
+git clone REPOSITORY_URL
+cd repository-folder-name
+git status
+git branch
+git fetch origin
+git checkout main
+git pull origin main
+git rebase origin/main
+git status
+git log --oneline
+
+experient 6
+
+git --version
+git config --global user.name "Rohini"
+git config --global user.email "your-email"
+mkdir experiment6
+cd experiment6
+git init
+echo "Hello" > 6.txt
+git add 6.txt
+git commit -m "Initial"
+git branch feature
+git checkout feature
+echo "Feature branch changes" >> 6.txt
+git status
+git add 6.txt
+git commit -m "added feature"
+git checkout master
+git merge --no-ff feature -m "merge feature into master"
+git status
+git log --oneline --graph
+
+experienct 7
+git --version
+git config --global user.name "Rohini"
+git config --global user.email "your-email"
+mkdir TagExp
+cd TagExp
+git init
+echo "Tag experiment" > 1.txt
+git add 1.txt
+git commit -m "Initial"
+git tag v1.0
+git tag
+git show v1.0
+
+experient 8
+
+git --version
+git config --global user.name "Rohini"
+git config --global user.email "your-email"
+mkdir CherryPick
+cd CherryPick
+git init
+git branch -M master
+echo "Hello" > 8.txt
+git add .
+git commit -m "Initial"
+git branch feature
+git checkout feature
+echo "feature one" >> 8.txt
+git commit -am "feature one"
+echo "feature three" >> 8.txt
+git commit -am "feature three"
+git log --oneline feature
+git checkout master
+git cherry-pick SHA
+git log --oneline
+git status
+
+
+
+
+
+
+
+
+
+
